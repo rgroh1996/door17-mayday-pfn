@@ -1,0 +1,20 @@
+{
+  "thinking_status": "active",
+  "n_train_rows": 262,
+  "n_test_rows": 137,
+  "n_test_flights": 12,
+  "models": {
+    "TabPFN-4-Thinking (group_col='flight_id')": {
+      "roc_auc": 0.9851851851851852,
+      "accuracy": 0.9781021897810219
+    },
+    "TabPFN-4 Base (group_col='flight_id')": {
+      "roc_auc": 1.0,
+      "accuracy": 1.0
+    },
+    "RandomForest (200 trees)": {
+      "roc_auc": 0.8870370370370371,
+      "accuracy": 0.9854014598540146
+    }
+  }
+}

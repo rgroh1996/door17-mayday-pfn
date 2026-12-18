@@ -1,0 +1,66 @@
+{
+  "backend": "tabpfn4",
+  "sim_duration_s": 9.08000000000002,
+  "wall_clock_s": 19.283462750259787,
+  "tabpfn": {
+    "crashed": false,
+    "delivered": true,
+    "final_pos": [
+      14.753627230298248,
+      -0.08977423504725675,
+      1.004304931668918
+    ],
+    "final_parcel_pos": [
+      14.701610922753733,
+      -0.10363146679299004,
+      0.6336883490295315
+    ],
+    "adapted_mid_air": true,
+    "post_strike_u0_hover_est": [
+      4.453941620008527,
+      3.786516309559053,
+      9.770649575258146,
+      3.9945681730968383
+    ],
+    "median_nav_latency_ms": 259.61179146543145,
+    "median_alloc_latency_ms": 224.48287485167384
+  },
+  "pid_baseline": {
+    "crashed": true,
+    "delivered": false,
+    "final_pos": [
+      9.959863592605041,
+      1.357716217957996,
+      0.06735426558141054
+    ]
+  },
+  "mlp_baseline": {
+    "crashed": true,
+    "delivered": false,
+    "final_pos": [
+      8.717637000545997,
+      0.43301406905880346,
+      0.06735478686451171
+    ]
+  },
+  "thinking_fleet_audit": {
+    "thinking_status": "active",
+    "n_train_rows": 262,
+    "n_test_rows": 137,
+    "n_test_flights": 12,
+    "models": {
+      "TabPFN-4-Thinking (group_col='flight_id')": {
+        "roc_auc": 0.9851851851851852,
+        "accuracy": 0.9781021897810219
+      },
+      "TabPFN-4 Base (group_col='flight_id')": {
+        "roc_auc": 1.0,
+        "accuracy": 1.0
+      },
+      "RandomForest (200 trees)": {
+        "roc_auc": 0.8870370370370371,
+        "accuracy": 0.9854014598540146
+      }
+    }
+  }
+}
