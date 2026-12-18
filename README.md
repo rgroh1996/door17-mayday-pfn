@@ -58,7 +58,7 @@ Two `TabPFN-4` (`v4_default`, `fit_mode="fit_with_cache"`) regressors run inside
 
 ## Quickstart
 
-Requires Python 3.11–3.12 ([`uv`](https://docs.astral.sh/uv/) recommended) and a [Prior Labs API token](https://platform.priorlabs.ai/account/api-keys) (mention `ADVENT26` if requesting extra Advent quota).
+Requires Python 3.11–3.12 ([`uv`](https://docs.astral.sh/uv/) recommended) and a [Prior Labs API token](https://platform.priorlabs.ai/account/api-keys).
 
 ```bash
 # 1. Install dependencies
