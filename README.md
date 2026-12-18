@@ -6,7 +6,11 @@
 
 *Submission for Prior Labs **Advent of TabPFN-4 · Door 17: Give Tabby Limbs***
 
-<img src="outputs/mayday_pfn_teaser.gif" alt="MAYDAY-PFN: TabPFN-4 Mid-Air Rotor Fault Compensation in a Snowstorm" width="840">
+<a href="https://youtu.be/SSnLBczI3Hw">
+  <img src="outputs/mayday_pfn_teaser.gif" alt="MAYDAY-PFN: TabPFN-4 Mid-Air Rotor Fault Compensation in a Snowstorm" width="840">
+</a>
+
+**[🎬 Watch the Full 42s Showcase Video on YouTube (`1080p @ 60 FPS`) ↗](https://youtu.be/SSnLBczI3Hw)**
 
 </div>
 
