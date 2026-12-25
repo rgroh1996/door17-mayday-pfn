@@ -49,7 +49,7 @@
     "n_test_rows": 137,
     "n_test_flights": 12,
     "models": {
-      "TabPFN-4-Thinking (group_col='flight_id')": {
+      "TabPFN-4-Thinking (no group_col)": {
         "roc_auc": 0.9851851851851852,
         "accuracy": 0.9781021897810219
       },

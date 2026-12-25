@@ -41,8 +41,8 @@ Two `TabPFN-4` (`v4_default`, `fit_mode="fit_with_cache"`) regressors run inside
    - **Detect (`40 ms`):** When Rotor #3 loses 58% lift, IMU motion lags TabPFN-4's expected thrust by `> 2.0 N`.
    - **Probe (`0.48 s`):** Logs `12` self-supervised `(achieved IMU accel → motor cmd)` rows from onboard sensors while falling.
    - **Adapt:** Appends the post-damage rows with **`sample_weight = 160x..260x`** (setting old healthy rows to `label_reliability = 0.01`) and refreshes the KV cache—immediately boosting Motor #3 hover trim from **`4.1 N → 9.8 N`** (`9.8 × 0.42 ≈ 4.1 N` actual lift).
-3. **Grouped Fleet Diagnostics (`TabPFN-4-Thinking` + `group_col`):**
-   [`thinking_audit.py`](src/mayday_pfn/diagnostics/thinking_audit.py) detects hidden rotor wear on held-out turbulent flights (`GroupShuffleSplit` on `flight_id`): **`1.000` ROC-AUC** (`TabPFN-4`) and **`0.985` ROC-AUC** (`TabPFN-4-Thinking`) vs. **`0.887`** (`RandomForest`).
+3. **Fleet Diagnostics (`TabPFN-4` + `group_col`, and `TabPFN-4-Thinking`):**
+   [`thinking_audit.py`](src/mayday_pfn/diagnostics/thinking_audit.py) detects hidden rotor wear on held-out turbulent flights (`GroupShuffleSplit` on `flight_id`): **`1.000` ROC-AUC** (`TabPFN-4` with `group_col`) and **`0.985` ROC-AUC** (`TabPFN-4-Thinking`, fitted without `group_col`, so not a like-for-like comparison) vs. **`0.887`** (`RandomForest`).
 
 ---
 
@@ -86,7 +86,7 @@ src/mayday_pfn/
 ├── data/              # Noisy multi-branch workshop log generator (sample_weight & label_reliability)
 ├── models/            # Pooled single-pass TabPFN-4 wrapper & 4,992-bin BarDistribution decoder
 ├── controllers/       # TabPFN-4 Navigator + Inverse-Dynamics Allocator, PyTorch MLP & SE(3) PID baselines
-├── diagnostics/       # TabPFN-4-Thinking & group_col="flight_id" fleet rotor-health benchmark
+├── diagnostics/       # Fleet rotor-health benchmark (TabPFN-4 with group_col, Thinking without)
 └── viz/               # Steady-cam director, 4-stage 3D blizzard particles & story HUD compositor
 ```
 

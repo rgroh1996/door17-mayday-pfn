@@ -1,8 +1,8 @@
 """Fleet Telemetry Diagnostics using TabPFN-4-Thinking & Grouped Data (`group_col`).
 
 Showcases TabPFN-4's December 2026 enterprise capabilities on Elf Pine's multi-episode logs:
-  - `thinking_mode=True`, `thinking_effort="mini"`
-  - `group_col="flight_id"` across non-IID time-ordered flight telemetry windows
+  - Thinking: `thinking_mode=True`, `thinking_effort="mini"`, fitted WITHOUT `flight_id` or `group_col`
+  - Standard TabPFN-4: `group_col="flight_id"`, so the two models do not see the same information
   - Evaluates rotor-fault detection ROC-AUC & accuracy against Random Forest on held-out flights.
 """
 
@@ -99,7 +99,7 @@ def run_thinking_fleet_audit(output_dir: Path) -> dict:
         "n_test_rows": int(len(test_df)),
         "n_test_flights": int(test_df["flight_id"].nunique()),
         "models": {
-            "TabPFN-4-Thinking (group_col='flight_id')": {
+            "TabPFN-4-Thinking (no group_col)": {
                 "roc_auc": float(roc_auc_score(y_te, prob_thinking)),
                 "accuracy": float(accuracy_score(y_te, pred_thinking)),
             },
